@@ -1,0 +1,1432 @@
+[
+  {
+    "id": "milk-kalleh-1l",
+    "name": {
+      "fa": "شیر کم‌چرب بطری کاله",
+      "en": "Kalleh Low-Fat Milk 1L",
+      "tr": "Kalleh Az Yağlı Süt 1L"
+    },
+    "cat": "dairy",
+    "col": "amazing",
+    "brand": "کاله",
+    "unit": "۱ لیتر",
+    "price": 32000,
+    "compare_price": 38000,
+    "stock_qty": 60,
+    "is_amazing": true,
+    "images": [
+      "/assets/img/sm-milk-kalleh"
+    ],
+    "sizes": [
+      "۱ لیتر"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "bestseller",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "شیر تازه پاستوریزه ۱.۵ درصد چربی، ارسال خنک روزانه.",
+      "en": "Kalleh Low-Fat Milk 1L",
+      "tr": "Kalleh Az Yağlı Süt 1L"
+    },
+    "detail": {
+      "fa": "تولید روز، مناسب صبحانه و مصرف روزانه خانواده.",
+      "en": "شیر تازه پاستوریزه ۱.۵ درصد چربی، ارسال خنک روزانه.",
+      "tr": "Kalleh Az Yağlı Süt 1L"
+    },
+    "fabric": {
+      "fa": "برند: کاله · واحد: ۱ لیتر",
+      "en": "Brand: کاله · ۱ لیتر",
+      "tr": "کاله · ۱ لیتر"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 0
+  },
+  {
+    "id": "cheese-feta-400",
+    "name": {
+      "fa": "پنیر سفید ایرانی روزانه",
+      "en": "Fresh White Feta Cheese 400g",
+      "tr": "Beyaz Peynir 400g"
+    },
+    "cat": "dairy",
+    "col": "amazing",
+    "brand": "صباح",
+    "unit": "۴۰۰ گرم",
+    "price": 68000,
+    "compare_price": 79000,
+    "stock_qty": 45,
+    "is_amazing": true,
+    "images": [
+      "/assets/img/sm-cheese-feta"
+    ],
+    "sizes": [
+      "۴۰۰ گرم"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "bestseller",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "بافت لطیف و کم‌نمک، تهیه‌شده از شیر تازه گاو.",
+      "en": "Fresh White Feta Cheese 400g",
+      "tr": "Beyaz Peynir 400g"
+    },
+    "detail": {
+      "fa": "مناسب صبحانه و سالاد، نگهداری در یخچال ۲ تا ۶ درجه.",
+      "en": "بافت لطیف و کم‌نمک، تهیه‌شده از شیر تازه گاو.",
+      "tr": "Beyaz Peynir 400g"
+    },
+    "fabric": {
+      "fa": "برند: صباح · واحد: ۴۰۰ گرم",
+      "en": "Brand: صباح · ۴۰۰ گرم",
+      "tr": "صباح · ۴۰۰ گرم"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 1
+  },
+  {
+    "id": "yogurt-greek-900",
+    "name": {
+      "fa": "ماست همزده یونانی پرپروتئین",
+      "en": "Creamy Greek Yogurt 900g",
+      "tr": "Süzme Yoğurt 900g"
+    },
+    "cat": "dairy",
+    "col": "fresh-daily",
+    "brand": "هراز",
+    "unit": "۹۰۰ گرم",
+    "price": 84000,
+    "compare_price": 94000,
+    "stock_qty": 38,
+    "is_amazing": false,
+    "images": [
+      "/assets/img/sm-yogurt-greek"
+    ],
+    "sizes": [
+      "۹۰۰ گرم"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "new",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "غلیظ، خامه‌ای و سرشار از پروتئین.",
+      "en": "Creamy Greek Yogurt 900g",
+      "tr": "Süzme Yoğurt 900g"
+    },
+    "detail": {
+      "fa": "بدون مواد نگهدارنده، تولید روزانه لبنیات تازه.",
+      "en": "غلیظ، خامه‌ای و سرشار از پروتئین.",
+      "tr": "Süzme Yoğurt 900g"
+    },
+    "fabric": {
+      "fa": "برند: هراز · واحد: ۹۰۰ گرم",
+      "en": "Brand: هراز · ۹۰۰ گرم",
+      "tr": "هراز · ۹۰۰ گرم"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 2
+  },
+  {
+    "id": "butter-farm-100",
+    "name": {
+      "fa": "کره حیوانی پاستوریزه",
+      "en": "Pasteurized Farm Butter 100g",
+      "tr": "Tereyağı 100g"
+    },
+    "cat": "dairy",
+    "col": "fresh-daily",
+    "brand": "میهن",
+    "unit": "۱۰۰ گرم",
+    "price": 44000,
+    "compare_price": 0,
+    "stock_qty": 55,
+    "is_amazing": false,
+    "images": [
+      "/assets/img/sm-butter-fresh"
+    ],
+    "sizes": [
+      "۱۰۰ گرم"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "کره طبیعی ۸۲٪ چربی با عطر خامه تازه.",
+      "en": "Pasteurized Farm Butter 100g",
+      "tr": "Tereyağı 100g"
+    },
+    "detail": {
+      "fa": "مناسب صبحانه و آشپزی، بسته‌بندی فویل بهداشتی.",
+      "en": "کره طبیعی ۸۲٪ چربی با عطر خامه تازه.",
+      "tr": "Tereyağı 100g"
+    },
+    "fabric": {
+      "fa": "برند: میهن · واحد: ۱۰۰ گرم",
+      "en": "Brand: میهن · ۱۰۰ گرم",
+      "tr": "میهن · ۱۰۰ گرم"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 3
+  },
+  {
+    "id": "apple-red-1kg",
+    "name": {
+      "fa": "سیب درختی سرخ ممتاز دماوند",
+      "en": "Damavand Red Apples 1kg",
+      "tr": "Kırmızı Elma 1kg"
+    },
+    "cat": "produce",
+    "col": "amazing",
+    "brand": "باغ دماوند",
+    "unit": "۱ کیلوگرم",
+    "price": 42000,
+    "compare_price": 52000,
+    "stock_qty": 80,
+    "is_amazing": true,
+    "images": [
+      "/assets/img/sm-apple-red"
+    ],
+    "sizes": [
+      "۱ کیلوگرم"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "bestseller",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "دست‌چین روزانه، ترد، آبدار و شیرین.",
+      "en": "Damavand Red Apples 1kg",
+      "tr": "Kırmızı Elma 1kg"
+    },
+    "detail": {
+      "fa": "شسته‌شده و دست‌چین‌شده توسط تیم کیفیت سوپرمارکت ولیعصر.",
+      "en": "دست‌چین روزانه، ترد، آبدار و شیرین.",
+      "tr": "Kırmızı Elma 1kg"
+    },
+    "fabric": {
+      "fa": "برند: باغ دماوند · واحد: ۱ کیلوگرم",
+      "en": "Brand: باغ دماوند · ۱ کیلوگرم",
+      "tr": "باغ دماوند · ۱ کیلوگرم"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 4
+  },
+  {
+    "id": "banana-fresh-1kg",
+    "name": {
+      "fa": "موز تازه درجه یک صادراتی",
+      "en": "Fresh Grade-A Bananas 1kg",
+      "tr": "Taze Muz 1kg"
+    },
+    "cat": "produce",
+    "col": "amazing",
+    "brand": "دست‌چین ولیعصر",
+    "unit": "۱ کیلوگرم",
+    "price": 98000,
+    "compare_price": 115000,
+    "stock_qty": 50,
+    "is_amazing": true,
+    "images": [
+      "/assets/img/sm-banana-fresh"
+    ],
+    "sizes": [
+      "۱ کیلوگرم"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "new",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "خوش‌عطر و رسیده، بدون لک و ضرب‌دیدگی.",
+      "en": "Fresh Grade-A Bananas 1kg",
+      "tr": "Taze Muz 1kg"
+    },
+    "detail": {
+      "fa": "بسته‌بندی محافظ جهت جلوگیری از له شدن در مسیر ارسال.",
+      "en": "خوش‌عطر و رسیده، بدون لک و ضرب‌دیدگی.",
+      "tr": "Taze Muz 1kg"
+    },
+    "fabric": {
+      "fa": "برند: دست‌چین ولیعصر · واحد: ۱ کیلوگرم",
+      "en": "Brand: دست‌چین ولیعصر · ۱ کیلوگرم",
+      "tr": "دست‌چین ولیعصر · ۱ کیلوگرم"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 5
+  },
+  {
+    "id": "tomato-vine-1kg",
+    "name": {
+      "fa": "گوجه‌فرنگی بوته‌ای تازه",
+      "en": "Fresh Vine Tomatoes 1kg",
+      "tr": "Salkım Domates 1kg"
+    },
+    "cat": "produce",
+    "col": "fresh-daily",
+    "brand": "گلخانه‌ای",
+    "unit": "۱ کیلوگرم",
+    "price": 36000,
+    "compare_price": 0,
+    "stock_qty": 70,
+    "is_amazing": false,
+    "images": [
+      "/assets/img/sm-tomato-vine"
+    ],
+    "sizes": [
+      "۱ کیلوگرم"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "گوشتی، خوش‌رنگ و برداشت روز.",
+      "en": "Fresh Vine Tomatoes 1kg",
+      "tr": "Salkım Domates 1kg"
+    },
+    "detail": {
+      "fa": "مناسب سالاد و پخت‌وپز روزمره.",
+      "en": "گوشتی، خوش‌رنگ و برداشت روز.",
+      "tr": "Salkım Domates 1kg"
+    },
+    "fabric": {
+      "fa": "برند: گلخانه‌ای · واحد: ۱ کیلوگرم",
+      "en": "Brand: گلخانه‌ای · ۱ کیلوگرم",
+      "tr": "گلخانه‌ای · ۱ کیلوگرم"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 6
+  },
+  {
+    "id": "avocado-hass-500",
+    "name": {
+      "fa": "آووکادو رسیده هاس",
+      "en": "Ripe Hass Avocado 500g",
+      "tr": "Olgun Avokado 500g"
+    },
+    "cat": "produce",
+    "col": "fresh-daily",
+    "brand": "ممتاز",
+    "unit": "۵۰۰ گرم",
+    "price": 185000,
+    "compare_price": 210000,
+    "stock_qty": 22,
+    "is_amazing": false,
+    "images": [
+      "/assets/img/sm-avocado-hass"
+    ],
+    "sizes": [
+      "۵۰۰ گرم"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "new",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "آماده مصرف، بافت کره‌ای و تازه.",
+      "en": "Ripe Hass Avocado 500g",
+      "tr": "Olgun Avokado 500g"
+    },
+    "detail": {
+      "fa": "انتخاب‌شده با نرمی استاندارد برای صبحانه و سالاد.",
+      "en": "آماده مصرف، بافت کره‌ای و تازه.",
+      "tr": "Olgun Avokado 500g"
+    },
+    "fabric": {
+      "fa": "برند: ممتاز · واحد: ۵۰۰ گرم",
+      "en": "Brand: ممتاز · ۵۰۰ گرم",
+      "tr": "ممتاز · ۵۰۰ گرم"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 7
+  },
+  {
+    "id": "toast-7grain-350",
+    "name": {
+      "fa": "نان تست هفت‌غله رژیمی",
+      "en": "7-Grain Bakery Toast 350g",
+      "tr": "7 Tahıllı Tost Ekmeği"
+    },
+    "cat": "bakery",
+    "col": "amazing",
+    "brand": "سنان",
+    "unit": "۳۵۰ گرم",
+    "price": 35000,
+    "compare_price": 42000,
+    "stock_qty": 40,
+    "is_amazing": true,
+    "images": [
+      "/assets/img/sm-toast-grain"
+    ],
+    "sizes": [
+      "۳۵۰ گرم"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "bestseller",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "پخت روز، سرشار از فیبر و دانه‌های کنجد و کتان.",
+      "en": "7-Grain Bakery Toast 350g",
+      "tr": "7 Tahıllı Tost Ekmeği"
+    },
+    "detail": {
+      "fa": "بدون قند افزوده، تازه و نرم.",
+      "en": "پخت روز، سرشار از فیبر و دانه‌های کنجد و کتان.",
+      "tr": "7 Tahıllı Tost Ekmeği"
+    },
+    "fabric": {
+      "fa": "برند: سنان · واحد: ۳۵۰ گرم",
+      "en": "Brand: سنان · ۳۵۰ گرم",
+      "tr": "سنان · ۳۵۰ گرم"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 8
+  },
+  {
+    "id": "croissant-butter-4",
+    "name": {
+      "fa": "کروسان کره‌ای تازه پخت روز",
+      "en": "Fresh Butter Croissants (4pk)",
+      "tr": "Tereyağlı Kruvasan (4'lü)"
+    },
+    "cat": "bakery",
+    "col": "fresh-daily",
+    "brand": "بیکری ولیعصر",
+    "unit": "بسته ۴ عددی",
+    "price": 76000,
+    "compare_price": 0,
+    "stock_qty": 30,
+    "is_amazing": false,
+    "images": [
+      "/assets/img/sm-croissant"
+    ],
+    "sizes": [
+      "بسته ۴ عددی"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "new",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "لایه‌لایه و ترد با کره حیوانی.",
+      "en": "Fresh Butter Croissants (4pk)",
+      "tr": "Tereyağlı Kruvasan (4'lü)"
+    },
+    "detail": {
+      "fa": "هر روز صبح در نانوایی اختصاصی پخته و بسته‌بندی می‌شود.",
+      "en": "لایه‌لایه و ترد با کره حیوانی.",
+      "tr": "Tereyağlı Kruvasan (4'lü)"
+    },
+    "fabric": {
+      "fa": "برند: بیکری ولیعصر · واحد: بسته ۴ عددی",
+      "en": "Brand: بیکری ولیعصر · بسته ۴ عددی",
+      "tr": "بیکری ولیعصر · بسته ۴ عددی"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 9
+  },
+  {
+    "id": "honey-sabalan-500",
+    "name": {
+      "fa": "عسل طبیعی چهل‌گیاه سبلان",
+      "en": "Natural Mountain Honey 500g",
+      "tr": "Doğal Yayla Balı 500g"
+    },
+    "cat": "bakery",
+    "col": "family-pantry",
+    "brand": "سبلان",
+    "unit": "۵۰۰ گرم",
+    "price": 245000,
+    "compare_price": 285000,
+    "stock_qty": 25,
+    "is_amazing": false,
+    "images": [
+      "/assets/img/sm-honey-natural"
+    ],
+    "sizes": [
+      "۵۰۰ گرم"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "campaign",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "خالص و بدون شکر افزوده با برگه آزمایش.",
+      "en": "Natural Mountain Honey 500g",
+      "tr": "Doğal Yayla Balı 500g"
+    },
+    "detail": {
+      "fa": "برداشت دامنه سبلان در شیشه بهداشتی.",
+      "en": "خالص و بدون شکر افزوده با برگه آزمایش.",
+      "tr": "Doğal Yayla Balı 500g"
+    },
+    "fabric": {
+      "fa": "برند: سبلان · واحد: ۵۰۰ گرم",
+      "en": "Brand: سبلان · ۵۰۰ گرم",
+      "tr": "سبلان · ۵۰۰ گرم"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 10
+  },
+  {
+    "id": "eggs-20pack",
+    "name": {
+      "fa": "تخم‌مرغ تازه غنی‌شده امگا۳",
+      "en": "Fresh Omega-3 Eggs (20pk)",
+      "tr": "Taze Omega-3 Yumurta (20'li)"
+    },
+    "cat": "protein",
+    "col": "amazing",
+    "brand": "تلاونگ",
+    "unit": "بسته ۲۰ عددی",
+    "price": 89000,
+    "compare_price": 105000,
+    "stock_qty": 65,
+    "is_amazing": true,
+    "images": [
+      "/assets/img/sm-eggs-20"
+    ],
+    "sizes": [
+      "بسته ۲۰ عددی"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "bestseller",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "تاریخ‌دار، تمیز و بسته‌بندی مقاوم.",
+      "en": "Fresh Omega-3 Eggs (20pk)",
+      "tr": "Taze Omega-3 Yumurta (20'li)"
+    },
+    "detail": {
+      "fa": "تأمین مستقیم روزانه از مزرعه با زرده طلایی.",
+      "en": "تاریخ‌دار، تمیز و بسته‌بندی مقاوم.",
+      "tr": "Taze Omega-3 Yumurta (20'li)"
+    },
+    "fabric": {
+      "fa": "برند: تلاونگ · واحد: بسته ۲۰ عددی",
+      "en": "Brand: تلاونگ · بسته ۲۰ عددی",
+      "tr": "تلاونگ · بسته ۲۰ عددی"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 11
+  },
+  {
+    "id": "chicken-fillet-800",
+    "name": {
+      "fa": "فیله مرغ تازه بسته‌بندی روز",
+      "en": "Fresh Chicken Fillet 800g",
+      "tr": "Taze Tavuk Fileto 800g"
+    },
+    "cat": "protein",
+    "col": "fresh-daily",
+    "brand": "به‌پرور",
+    "unit": "۸۰۰ گرم",
+    "price": 178000,
+    "compare_price": 198000,
+    "stock_qty": 32,
+    "is_amazing": false,
+    "images": [
+      "/assets/img/sm-chicken-fillet"
+    ],
+    "sizes": [
+      "۸۰۰ گرم"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "bestseller",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "کشتار روز، بدون استخوان و ارسال با زنجیره سرد.",
+      "en": "Fresh Chicken Fillet 800g",
+      "tr": "Taze Tavuk Fileto 800g"
+    },
+    "detail": {
+      "fa": "بسته‌بندی وکیوم بهداشتی، مناسب گریل و خوراک.",
+      "en": "کشتار روز، بدون استخوان و ارسال با زنجیره سرد.",
+      "tr": "Taze Tavuk Fileto 800g"
+    },
+    "fabric": {
+      "fa": "برند: به‌پرور · واحد: ۸۰۰ گرم",
+      "en": "Brand: به‌پرور · ۸۰۰ گرم",
+      "tr": "به‌پرور · ۸۰۰ گرم"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 12
+  },
+  {
+    "id": "tuna-olive-180",
+    "name": {
+      "fa": "کنسرو ماهی تن در روغن زیتون",
+      "en": "Tuna in Olive Oil 180g",
+      "tr": "Zeytinyağlı Ton Balığı 180g"
+    },
+    "cat": "protein",
+    "col": "family-pantry",
+    "brand": "تحفه",
+    "unit": "۱۸۰ گرم",
+    "price": 94000,
+    "compare_price": 108000,
+    "stock_qty": 90,
+    "is_amazing": false,
+    "images": [
+      "/assets/img/sm-tuna-olive"
+    ],
+    "sizes": [
+      "۱۸۰ گرم"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "تکه‌های درشت ماهی هوور با روغن زیتون تصفیه‌شده.",
+      "en": "Tuna in Olive Oil 180g",
+      "tr": "Zeytinyağlı Ton Balığı 180g"
+    },
+    "detail": {
+      "fa": "درب آسان‌بازشو، بدون مواد نگهدارنده.",
+      "en": "تکه‌های درشت ماهی هوور با روغن زیتون تصفیه‌شده.",
+      "tr": "Zeytinyağlı Ton Balığı 180g"
+    },
+    "fabric": {
+      "fa": "برند: تحفه · واحد: ۱۸۰ گرم",
+      "en": "Brand: تحفه · ۱۸۰ گرم",
+      "tr": "تحفه · ۱۸۰ گرم"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 13
+  },
+  {
+    "id": "oil-sunflower-1800",
+    "name": {
+      "fa": "روغن آفتابگردان پخت‌وپز طبیعت",
+      "en": "Tabiat Sunflower Oil 1.8L",
+      "tr": "Ayçiçek Yağı 1.8L"
+    },
+    "cat": "pantry",
+    "col": "amazing",
+    "brand": "طبیعت",
+    "unit": "۱.۸ لیتر",
+    "price": 115000,
+    "compare_price": 135000,
+    "stock_qty": 75,
+    "is_amazing": true,
+    "images": [
+      "/assets/img/sm-oil-sunflower"
+    ],
+    "sizes": [
+      "۱.۸ لیتر"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "bestseller",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "حاوی ویتامین E و بدون ترانس، مناسب پخت‌وپز.",
+      "en": "Tabiat Sunflower Oil 1.8L",
+      "tr": "Ayçiçek Yağı 1.8L"
+    },
+    "detail": {
+      "fa": "بطری دسته‌دار ۱.۸ لیتری، تولید جدید.",
+      "en": "حاوی ویتامین E و بدون ترانس، مناسب پخت‌وپز.",
+      "tr": "Ayçiçek Yağı 1.8L"
+    },
+    "fabric": {
+      "fa": "برند: طبیعت · واحد: ۱.۸ لیتر",
+      "en": "Brand: طبیعت · ۱.۸ لیتر",
+      "tr": "طبیعت · ۱.۸ لیتر"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 14
+  },
+  {
+    "id": "rice-hashemi-5kg",
+    "name": {
+      "fa": "برنج هاشمی درجه یک شمال",
+      "en": "Premium Hashemi Rice 5kg",
+      "tr": "Hashemi Pirinç 5kg"
+    },
+    "cat": "pantry",
+    "col": "family-pantry",
+    "brand": "طبیعت",
+    "unit": "۵ کیلوگرم",
+    "price": 620000,
+    "compare_price": 695000,
+    "stock_qty": 40,
+    "is_amazing": true,
+    "images": [
+      "/assets/img/sm-rice-hashemi"
+    ],
+    "sizes": [
+      "۵ کیلوگرم"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "campaign",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "خوش‌عطر، خوش‌پخت و سورت‌شده لیزری.",
+      "en": "Premium Hashemi Rice 5kg",
+      "tr": "Hashemi Pirinç 5kg"
+    },
+    "detail": {
+      "fa": "محصول امسال گیلان، بدون شکستگی و یکدست.",
+      "en": "خوش‌عطر، خوش‌پخت و سورت‌شده لیزری.",
+      "tr": "Hashemi Pirinç 5kg"
+    },
+    "fabric": {
+      "fa": "برند: طبیعت · واحد: ۵ کیلوگرم",
+      "en": "Brand: طبیعت · ۵ کیلوگرم",
+      "tr": "طبیعت · ۵ کیلوگرم"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 15
+  },
+  {
+    "id": "pasta-spaghetti-700",
+    "name": {
+      "fa": "اسپاگتی قطر ۱.۷ سمولینا",
+      "en": "Semolina Spaghetti 1.7 (700g)",
+      "tr": "Spagetti Makarna 700g"
+    },
+    "cat": "pantry",
+    "col": "family-pantry",
+    "brand": "تک‌ماکارون",
+    "unit": "۷۰۰ گرم",
+    "price": 46000,
+    "compare_price": 0,
+    "stock_qty": 110,
+    "is_amazing": false,
+    "images": [
+      "/assets/img/sm-pasta-spaghetti"
+    ],
+    "sizes": [
+      "۷۰۰ گرم"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "تهیه‌شده از آرد سمولینا خالص، بدون وا رفتن.",
+      "en": "Semolina Spaghetti 1.7 (700g)",
+      "tr": "Spagetti Makarna 700g"
+    },
+    "detail": {
+      "fa": "بسته ۷۰۰ گرمی مناسب ۴ تا ۵ نفر.",
+      "en": "تهیه‌شده از آرد سمولینا خالص، بدون وا رفتن.",
+      "tr": "Spagetti Makarna 700g"
+    },
+    "fabric": {
+      "fa": "برند: تک‌ماکارون · واحد: ۷۰۰ گرم",
+      "en": "Brand: تک‌ماکارون · ۷۰۰ گرم",
+      "tr": "تک‌ماکارون · ۷۰۰ گرم"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 16
+  },
+  {
+    "id": "tomato-paste-800",
+    "name": {
+      "fa": "رب گوجه‌فرنگی غلیظ روژین",
+      "en": "Rojin Rich Tomato Paste 800g",
+      "tr": "Domates Salçası 800g"
+    },
+    "cat": "pantry",
+    "col": "family-pantry",
+    "brand": "روژین",
+    "unit": "۸۰۰ گرم",
+    "price": 74000,
+    "compare_price": 84000,
+    "stock_qty": 85,
+    "is_amazing": false,
+    "images": [
+      "/assets/img/sm-paste-tomato"
+    ],
+    "sizes": [
+      "۸۰۰ گرم"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "bestseller",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "رنگ طبیعی و غلظت عالی، درب آسان‌بازشو.",
+      "en": "Rojin Rich Tomato Paste 800g",
+      "tr": "Domates Salçası 800g"
+    },
+    "detail": {
+      "fa": "تولیدشده از گوجه‌فرنگی تازه بدون افزودنی رنگ.",
+      "en": "رنگ طبیعی و غلظت عالی، درب آسان‌بازشو.",
+      "tr": "Domates Salçası 800g"
+    },
+    "fabric": {
+      "fa": "برند: روژین · واحد: ۸۰۰ گرم",
+      "en": "Brand: روژین · ۸۰۰ گرم",
+      "tr": "روژین · ۸۰۰ گرم"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 17
+  },
+  {
+    "id": "orange-juice-1l",
+    "name": {
+      "fa": "آب پرتقال ۱۰۰٪ طبیعی پالپ‌دار",
+      "en": "100% Natural Orange Juice 1L",
+      "tr": "%100 Doğal Portakal Suyu 1L"
+    },
+    "cat": "drinks",
+    "col": "amazing",
+    "brand": "سن‌ایچ",
+    "unit": "۱ لیتر",
+    "price": 64000,
+    "compare_price": 76000,
+    "stock_qty": 55,
+    "is_amazing": true,
+    "images": [
+      "/assets/img/sm-orange-juice"
+    ],
+    "sizes": [
+      "۱ لیتر"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "new",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "بدون شکر افزوده، غنی از ویتامین C.",
+      "en": "100% Natural Orange Juice 1L",
+      "tr": "%100 Doğal Portakal Suyu 1L"
+    },
+    "detail": {
+      "fa": "تکان دهید و خنک میل کنید.",
+      "en": "بدون شکر افزوده، غنی از ویتامین C.",
+      "tr": "%100 Doğal Portakal Suyu 1L"
+    },
+    "fabric": {
+      "fa": "برند: سن‌ایچ · واحد: ۱ لیتر",
+      "en": "Brand: سن‌ایچ · ۱ لیتر",
+      "tr": "سن‌ایچ · ۱ لیتر"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 18
+  },
+  {
+    "id": "tea-earlgrey-500",
+    "name": {
+      "fa": "چای سیاه عطری ارل‌گری سیلان",
+      "en": "Ceylon Earl Grey Tea 500g",
+      "tr": "Seylan Earl Grey Çay 500g"
+    },
+    "cat": "drinks",
+    "col": "family-pantry",
+    "brand": "احمد",
+    "unit": "۵۰۰ گرم",
+    "price": 295000,
+    "compare_price": 330000,
+    "stock_qty": 45,
+    "is_amazing": false,
+    "images": [
+      "/assets/img/sm-tea-earlgrey"
+    ],
+    "sizes": [
+      "۵۰۰ گرم"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "bestseller",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "برگ درشت سیلان با عطر ملایم برگاموت.",
+      "en": "Ceylon Earl Grey Tea 500g",
+      "tr": "Seylan Earl Grey Çay 500g"
+    },
+    "detail": {
+      "fa": "دم‌کشیدن در ۸ دقیقه با رنگ شفاف و طعم اصیل.",
+      "en": "برگ درشت سیلان با عطر ملایم برگاموت.",
+      "tr": "Seylan Earl Grey Çay 500g"
+    },
+    "fabric": {
+      "fa": "برند: احمد · واحد: ۵۰۰ گرم",
+      "en": "Brand: احمد · ۵۰۰ گرم",
+      "tr": "احمد · ۵۰۰ گرم"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 19
+  },
+  {
+    "id": "coffee-arabica-250",
+    "name": {
+      "fa": "قهوه ۱۰۰٪ عربیکا رُست مدیوم",
+      "en": "100% Arabica Coffee 250g",
+      "tr": "%100 Arabica Kahve 250g"
+    },
+    "cat": "drinks",
+    "col": "fresh-daily",
+    "brand": "رستری ولیعصر",
+    "unit": "۲۵۰ گرم",
+    "price": 265000,
+    "compare_price": 0,
+    "stock_qty": 34,
+    "is_amazing": false,
+    "images": [
+      "/assets/img/sm-coffee-arabica"
+    ],
+    "sizes": [
+      "۲۵۰ گرم"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "new",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "آسیاب مناسب اسپرسو و موکاپات، عطر شکلات و فندق.",
+      "en": "100% Arabica Coffee 250g",
+      "tr": "%100 Arabica Kahve 250g"
+    },
+    "detail": {
+      "fa": "بسته‌بندی سوپاپ‌دار برای حفظ طراوت.",
+      "en": "آسیاب مناسب اسپرسو و موکاپات، عطر شکلات و فندق.",
+      "tr": "%100 Arabica Kahve 250g"
+    },
+    "fabric": {
+      "fa": "برند: رستری ولیعصر · واحد: ۲۵۰ گرم",
+      "en": "Brand: رستری ولیعصر · ۲۵۰ گرم",
+      "tr": "رستری ولیعصر · ۲۵۰ گرم"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 20
+  },
+  {
+    "id": "dark-choc-78",
+    "name": {
+      "fa": "شکلات تلخ ۷۸٪ کاکائو ممتاز",
+      "en": "78% Dark Chocolate 100g",
+      "tr": "%78 Bitter Çikolata 100g"
+    },
+    "cat": "snacks",
+    "col": "fresh-daily",
+    "brand": "فرمند",
+    "unit": "۱۰۰ گرم",
+    "price": 62000,
+    "compare_price": 72000,
+    "stock_qty": 60,
+    "is_amazing": false,
+    "images": [
+      "/assets/img/sm-dark-choc"
+    ],
+    "sizes": [
+      "۱۰۰ گرم"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "تلخی متعادل و بافت لطیف، مناسب کنار قهوه.",
+      "en": "78% Dark Chocolate 100g",
+      "tr": "%78 Bitter Çikolata 100g"
+    },
+    "detail": {
+      "fa": "بدون روغن پالم، کره کاکائو خالص.",
+      "en": "تلخی متعادل و بافت لطیف، مناسب کنار قهوه.",
+      "tr": "%78 Bitter Çikolata 100g"
+    },
+    "fabric": {
+      "fa": "برند: فرمند · واحد: ۱۰۰ گرم",
+      "en": "Brand: فرمند · ۱۰۰ گرم",
+      "tr": "فرمند · ۱۰۰ گرم"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 21
+  },
+  {
+    "id": "pistachio-akbari-400",
+    "name": {
+      "fa": "پسته اکبری برشته زعفرانی",
+      "en": "Roasted Saffron Pistachios 400g",
+      "tr": "Kavrulmuş Antep Fıstığı 400g"
+    },
+    "cat": "snacks",
+    "col": "amazing",
+    "brand": "آجیل ولیعصر",
+    "unit": "۴۰۰ گرم",
+    "price": 365000,
+    "compare_price": 420000,
+    "stock_qty": 28,
+    "is_amazing": true,
+    "images": [
+      "/assets/img/sm-pistachio"
+    ],
+    "sizes": [
+      "۴۰۰ گرم"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "campaign",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "خندان، درشت و برشته‌شده تازه در هفته جاری.",
+      "en": "Roasted Saffron Pistachios 400g",
+      "tr": "Kavrulmuş Antep Fıstığı 400g"
+    },
+    "detail": {
+      "fa": "بسته‌بندی زیپ‌کیپ برای حفظ تردی.",
+      "en": "خندان، درشت و برشته‌شده تازه در هفته جاری.",
+      "tr": "Kavrulmuş Antep Fıstığı 400g"
+    },
+    "fabric": {
+      "fa": "برند: آجیل ولیعصر · واحد: ۴۰۰ گرم",
+      "en": "Brand: آجیل ولیعصر · ۴۰۰ گرم",
+      "tr": "آجیل ولیعصر · ۴۰۰ گرم"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 22
+  },
+  {
+    "id": "dish-liquid-1l",
+    "name": {
+      "fa": "مایع ظرفشویی لیمویی پریل",
+      "en": "Pril Lemon Dishwashing Liquid 1L",
+      "tr": "Limonlu Bulaşık Deterjanı 1L"
+    },
+    "cat": "homecare",
+    "col": "amazing",
+    "brand": "پریل",
+    "unit": "۱ لیتر",
+    "price": 68000,
+    "compare_price": 82000,
+    "stock_qty": 70,
+    "is_amazing": true,
+    "images": [
+      "/assets/img/sm-dish-liquid"
+    ],
+    "sizes": [
+      "۱ لیتر"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "bestseller",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "چربی‌زدایی قوی و سازگار با پوست دست.",
+      "en": "Pril Lemon Dishwashing Liquid 1L",
+      "tr": "Limonlu Bulaşık Deterjanı 1L"
+    },
+    "detail": {
+      "fa": "رایحه لیموی تازه، کف غلیظ و به‌صرفه.",
+      "en": "چربی‌زدایی قوی و سازگار با پوست دست.",
+      "tr": "Limonlu Bulaşık Deterjanı 1L"
+    },
+    "fabric": {
+      "fa": "برند: پریل · واحد: ۱ لیتر",
+      "en": "Brand: پریل · ۱ لیتر",
+      "tr": "پریل · ۱ لیتر"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 23
+  },
+  {
+    "id": "laundry-gel-2500",
+    "name": {
+      "fa": "مایع لباسشویی رنگین‌شوی پرسیل",
+      "en": "Persil Color Laundry Gel 2.5L",
+      "tr": "Renkliler İçin Sıvı Deterjan 2.5L"
+    },
+    "cat": "homecare",
+    "col": "family-pantry",
+    "brand": "پرسیل",
+    "unit": "۲.۵ لیتر",
+    "price": 235000,
+    "compare_price": 275000,
+    "stock_qty": 45,
+    "is_amazing": false,
+    "images": [
+      "/assets/img/sm-laundry-gel"
+    ],
+    "sizes": [
+      "۲.۵ لیتر"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "bestseller",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "محافظ بافت و رنگ لباس، مناسب ۴۰ بار شستشو.",
+      "en": "Persil Color Laundry Gel 2.5L",
+      "tr": "Renkliler İçin Sıvı Deterjan 2.5L"
+    },
+    "detail": {
+      "fa": "فرمولاسیون آنزیم‌دار جهت لکه‌بری در آب سرد.",
+      "en": "محافظ بافت و رنگ لباس، مناسب ۴۰ بار شستشو.",
+      "tr": "Renkliler İçin Sıvı Deterjan 2.5L"
+    },
+    "fabric": {
+      "fa": "برند: پرسیل · واحد: ۲.۵ لیتر",
+      "en": "Brand: پرسیل · ۲.۵ لیتر",
+      "tr": "پرسیل · ۲.۵ لیتر"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 24
+  },
+  {
+    "id": "tissue-200-box",
+    "name": {
+      "fa": "دستمال کاغذی جعبه‌ای ۲۰۰ برگ",
+      "en": "Soft 2-Ply Facial Tissues (200)",
+      "tr": "Kutu Mendil 200 Yaprak"
+    },
+    "cat": "homecare",
+    "col": "family-pantry",
+    "brand": "تنو",
+    "unit": "۲۰۰ برگ دولایه",
+    "price": 48000,
+    "compare_price": 56000,
+    "stock_qty": 95,
+    "is_amazing": false,
+    "images": [
+      "/assets/img/sm-tissue-box"
+    ],
+    "sizes": [
+      "۲۰۰ برگ دولایه"
+    ],
+    "soldout": [],
+    "fit": "true",
+    "badge": "",
+    "colours": [
+      {
+        "hex": "#1D9A56",
+        "fa": "بسته‌بندی استاندارد",
+        "en": "Standard Pack",
+        "tr": "Standart Paket"
+      }
+    ],
+    "note": {
+      "fa": "نرم، بدون پرز و ساخته‌شده از تیشو خالص.",
+      "en": "Soft 2-Ply Facial Tissues (200)",
+      "tr": "Kutu Mendil 200 Yaprak"
+    },
+    "detail": {
+      "fa": "جعبه طرح مدرن مناسب منزل و محل کار.",
+      "en": "نرم، بدون پرز و ساخته‌شده از تیشو خالص.",
+      "tr": "Kutu Mendil 200 Yaprak"
+    },
+    "fabric": {
+      "fa": "برند: تنو · واحد: ۲۰۰ برگ دولایه",
+      "en": "Brand: تنو · ۲۰۰ برگ دولایه",
+      "tr": "تنو · ۲۰۰ برگ دولایه"
+    },
+    "care": {
+      "fa": "در جای خشک و خنک یا یخچال طبق برچسب محصول نگهداری شود.",
+      "en": "Store cool & dry or refrigerate as labelled.",
+      "tr": "Serin ve kuru yerde saklayın."
+    },
+    "visible": true,
+    "sort": 25
+  }
+]
